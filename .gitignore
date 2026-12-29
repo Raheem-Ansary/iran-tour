@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules/
+
+# Next.js and Vercel
+/.next/
+/out/
+/.vercel/
+next-env.d.ts
+*.tsbuildinfo
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+
+# Local configuration and logs
+.env*
+!.env.example
+npm-debug.log*
